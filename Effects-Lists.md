@@ -1,7 +1,7 @@
 Builds of the NightDriverLED system run on an environment (LINK) and provide a group of EFFECTS that control the blinking. Broadly, they fall into three categories:
-# strips for or or more lines of WS281x-style bulbs. 
-# grids that are pre-formed arrays of WS281x-style bulbs that come in shapes like rectangles, squares, circles, or even hexagons.
-# matrix
+* strips for or or more lines of WS281x-style bulbs. 
+* grids that are pre-formed arrays of WS281x-style bulbs that come in shapes like rectangles, squares, circles, or even hexagons.
+* matrix
 
 ## Strips
 
@@ -23,7 +23,7 @@ I (robertl) *think* this target exists as a colorserver target to be fed from a 
 ### Single Insulator
  A single glass insulator with a 12-pixel ring and then a 7=pixel "bonus" ring in the middle
 ### Insulators
- A set of 5 Hemmingray glass insulators that each have a ring of 12 LEDs.  Music reactive to the beat.
+ A set of 5 [Hemmingray glass insulators](https://www.hemingray.net/) that each have a ring of 12 LEDs.  Music reactive to the beat.
 
 
 ## Grid
