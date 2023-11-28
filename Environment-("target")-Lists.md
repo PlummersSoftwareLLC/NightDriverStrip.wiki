@@ -72,19 +72,31 @@ Environments can inherit definitions from other environments via interpolation. 
 * runs on: [Heltec WiFi Kit 32 (V3)](https://docs.platformio.org/en/latest/boards/espressif32/heltec_wifi_kit_32_V3.html#heltec-wifi-kit-32-v3)
 * requires:
 
-insulators
-lantern
-laserline
-ledstrip
-ledstrip_feather
-ledstrip_feather_hexagon
-ledstrip_feather_wrover
-ledstrip_pico
-ledstriplite
-lilygo-tdisplay-s3-demo
-m5demo
-m5plusdemo
-magicmirror
+### insulators
+
+### lantern
+
+### laserline
+
+### ledstrip
+
+### ledstrip_feather
+
+### ledstrip_feather_hexagon
+
+### ledstrip_feather_wrover
+
+### ledstrip_pico
+
+### ledstriplite
+
+### lilygo-tdisplay-s3-demo
+
+### m5demo
+
+### m5plusdemo
+
+### magicmirror
 
 ### mesmerizer
 
@@ -130,8 +142,11 @@ panlee
 
 NTS(robertl): The spectrum configurations are soooooo messy
 
-ttgo
-umbrella
-xmastrees
-yd-esp32-s3-demo
+### ttgo
+
+### umbrella
+
+### xmastrees
+
+### yd-esp32-s3-demo
 
