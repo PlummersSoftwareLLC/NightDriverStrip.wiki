@@ -6,15 +6,14 @@ Builds of the NightDriverLED system run on an environment (LINK) and provide a g
 ## Strips
 
 ### Demo
-The simplest demo configuration. This does not use the OLED, LCD, or anything fancy, it simply drives the first 144 leds on each of the eight available channels with a simple rainbow effect
+The simplest configuration. This is the "hello, world" of WS281x lights with NightDriverLED. Even if present, this target does not use the OLED, LCD, or anything fancy; it simply drives the first 144 LEDs on each of the eight available channels with a simple rainbow effect to confirm that everything works.
 
 ### Lantern
-
 A railway-style lantern with concentric rings of light (16+12+8+1)
 
-### Treeset
 
 ### Laserline
+FIXME: I think there's a video on this that's used to show power sag and injection opportunities.
 
 ### LEDSTRIP
 8 channel * 144 LEDs each.
@@ -29,33 +28,29 @@ I (robertl) *think* this target exists as a colorserver target to be fed from a 
 ## Grid
 
 ### SPECTRUM
-
     // This project is set up as a 48x16 matrix of 16x16 WS2812B panels such as: https://amzn.to/3ABs5DK
     // It uses an M5StickCPlus which has a microphone and LCD built in:  https://amzn.to/3CrvCFh
     // It displays a spectrum analyzer and music visualizer
 
 ### TTGO
-
 Variant of Spectrum set up for a TTGO using a MAX4466 microphone on pin27
 
     // This project is set up as a 48x16 matrix of 16x16 WS2812B panels such as: https://amzn.to/3ABs5DK
     // It displays a spectrum analyzer and music visualizer
 
-###  ATOMLIGHT
-
+### ATOMLIGHT
 This is the "Tiki Atomic Fire Lamp" project, which is an LED lamp with 4 arms of 53 LEDs each. Each arm is wired as a separate channel.
 
 ### UMBRELLA
 The "Tiki Fire Umbrella" project, with 8 channels
 ...but in reality, it's one channel wired to 8 arms. :-/
+TODO: Find YT Video Link
 
 ### MAGICMIRROR
-
 A magic infinity mirror such as: https://amzn.to/3lEZo2D
 I then replaced the white LEDs with a WS2812B strip and a heltec32 module:
 
 ### HEXAGON
-
 The comment says it's for Christmas trees. 👎 
 
 ### Fan Set
@@ -72,12 +67,13 @@ The comment says it's for Christmas trees. 👎
 This project uses a HUB75 matrix (standard 64 pixels wide and 32 high), to show a wide range of
 effects. Its primary target device is the Mesmerizer board designed by Dave Plummer
 
-### ---OTHER MESMERIZER---
+### ~~OTHER MESMERIZER~~
 
 
 ## NEEDS INVESTIGATION
 
 ### XMASTREE
+### Treeset (Different than XMASTREE)
 ### CHIEFTAIN - 12 wide? That makes no sense.
 ### BELT
 I was asked to wear something sparkly once, so I made an LED belt...
